@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: process.env.REACT_APP_API_URL || "http://localhost:8000",
+  baseURL: process.env.REACT_APP_API_URL || "https://tamil-learning-assistant.onrender.com",
   timeout: 300000,  // 5 min timeout for LLM responses
 });
 
